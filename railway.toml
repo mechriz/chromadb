@@ -1,0 +1,13 @@
+[build]
+dockerfile = "Dockerfile"
+
+[deploy]
+healthcheck_path = "/"
+healthcheck_timeout = 30
+
+[[services]]
+name = "chromadb"
+
+[services.networking]
+public = true
+port = 8000
